@@ -1,26 +1,14 @@
 [
   {
-    "name": "KOSPI",
-    "value": "5,303.23",
-    "change": "+1.52%",
-    "dir": "up"
-  },
-  {
-    "name": "KOSDAQ",
-    "value": "724.15",
-    "change": "+2.39%",
-    "dir": "up"
-  },
-  {
     "name": "NASDAQ",
-    "value": "23,826.04",
-    "change": "-1.49%",
-    "dir": "down"
+    "value": "24,016.28",
+    "change": "+0.80%",
+    "dir": "up"
   },
   {
     "name": "S&P 500",
-    "value": "7,222.54",
-    "change": "-1.02%",
-    "dir": "down"
+    "value": "7,247.70",
+    "change": "+0.35%",
+    "dir": "up"
   }
 ]
