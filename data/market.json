@@ -1,8 +1,14 @@
 [
   {
     "name": "NASDAQ",
-    "value": "24,745.98",
-    "change": "-1.08%",
-    "dir": "down"
+    "value": "nan",
+    "change": "nan%",
+    "dir": "flat"
+  },
+  {
+    "name": "S&P 500",
+    "value": "nan",
+    "change": "nan%",
+    "dir": "flat"
   }
 ]
