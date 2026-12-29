@@ -1,5 +1,17 @@
 [
   {
+    "name": "KOSPI",
+    "value": "5,215.32",
+    "change": "+1.48%",
+    "dir": "up"
+  },
+  {
+    "name": "KOSDAQ",
+    "value": "758.22",
+    "change": "+2.78%",
+    "dir": "up"
+  },
+  {
     "name": "NASDAQ",
     "value": "25,090.63",
     "change": "-0.38%",
