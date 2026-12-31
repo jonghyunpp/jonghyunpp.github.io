@@ -13,14 +13,14 @@
   },
   {
     "name": "NASDAQ",
-    "value": "24,729.82",
-    "change": "-0.83%",
+    "value": "24,391.59",
+    "change": "-1.37%",
     "dir": "down"
   },
   {
     "name": "S&P 500",
-    "value": "7,331.44",
-    "change": "-0.84%",
+    "value": "7,243.23",
+    "change": "-1.20%",
     "dir": "down"
   }
 ]
